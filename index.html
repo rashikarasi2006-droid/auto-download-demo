@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auto File Download</title>
+</head>
+<body>
+
+<h2>Downloading file...</h2>
+<p>If download does not start, <a href="sample.pdf" download>click here</a>.</p>
+
+<script>
+    window.onload = function () {
+        const link = document.createElement("a");
+        link.href = "sample.pdf";   // file name
+        link.download = "sample.pdf";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    };
+</script>
+
+</body>
+</html>
